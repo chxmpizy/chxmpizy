@@ -1,7 +1,7 @@
 <h1>Hi 👋, I'm Rattasat Onnomdee</h1>
-<h3>I'm passionate for Date Engineer / Software Engineer</h3>
+<h3>I'm passionate for Devops / Software Engineer</h3>
 
-- 🌱 I’m currently learning **Data Engineering and some AI trend.**
+- 🌱 I’m currently learning **Devops , Cloud and some AI trend.**
 
 - 👨‍💻 All of my projects are available at [https://rattasxt.netlify.app/](https://rattasxt.netlify.app/)
 
